@@ -1,6 +1,7 @@
 Welcome to the skat wiki!
 
 https://pl.wikipedia.org/wiki/Skat
+
 https://en.wikipedia.org/wiki/Skat_(card_game)
 
 ![2023-08-17-14-29-14-073](https://github.com/mateusz-bartosiak/skat/assets/28191476/ad5e35b9-df6c-4ada-9143-d9ba2eb6c39f)
